@@ -7,7 +7,7 @@ from typing import Iterable
 
 import psycopg
 
-from secrets import get_secret
+from app_secrets import get_secret
 
 
 class NullStore:

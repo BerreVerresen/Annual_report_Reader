@@ -20,7 +20,7 @@ from extractor import build_extraction_plan, chat_guide, extract_all
 from models import CompanyProfile
 from pdf_processor import PageData, load_pdf, profile_company, scan_all_pages
 from persistence import AnnualReportPersistence
-from secrets import get_secret
+from app_secrets import get_secret
 
 st.set_page_config(
     page_title="Annual Report Extractor",
